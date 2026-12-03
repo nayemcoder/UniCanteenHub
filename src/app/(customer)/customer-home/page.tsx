@@ -24,7 +24,7 @@ const CustomerHome = () => {
     const canteens: Canteen[] = [
         {
             name: "Olympia Cafe",
-            image: "https://i.ibb.co.com/N29Lm2CS/olympia.png",
+            image: "/images/canteens/olympia.png",
             location: "North Campus",
             rating: "4.5",
             href: "/customer-home/olympia-cafe",
@@ -32,7 +32,7 @@ const CustomerHome = () => {
         },
         {
             name: "Khans Kitchen",
-            image: "https://i.ibb.co.com/00kZFSW/khans.png",
+            image: "/images/canteens/khans.png",
             location: "South Campus",
             rating: "4.3",
             href: "/customer-home/khans-kitchen",
@@ -40,7 +40,7 @@ const CustomerHome = () => {
         },
         {
             name: "Neptune Cafe",
-            image: "https://i.ibb.co.com/zhHLwb0x/neptune.png",
+            image: "/images/canteens/neptune.png",
             location: "East Campus",
             rating: "4.4",
             href: "/customer-home/neptune-cafe",
