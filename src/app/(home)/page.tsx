@@ -37,7 +37,9 @@ const Home = () => {
         async function fetchFeatured() {
             const res = await fetch("/api/customer-home/featured-items/");
             const data = await res.json();
-            setFeaturedItems(data);
+            if (res.ok && Array.isArray(data)) {
+                setFeaturedItems(data);
+            }
         }
         fetchFeatured();
     }, []);

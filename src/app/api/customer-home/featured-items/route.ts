@@ -9,7 +9,7 @@ export async function GET() {
     orderBy: { createdAt: "desc" },
   });
   if (!items || items.length === 0) {
-    return NextResponse.json({ message: "No featured items found" }, { status: 404 });
+    return NextResponse.json([]);
   }
   return NextResponse.json(items);
   // return NextResponse.json([]);

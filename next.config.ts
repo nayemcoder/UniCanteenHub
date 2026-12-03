@@ -1,6 +1,9 @@
 import type { NextConfig } from "next";
 // all okay phme
 const nextConfig: NextConfig = {
+    experimental: {
+        turbopackUseSystemTlsCerts: true,
+    },
     images: {
         remotePatterns: [
             {

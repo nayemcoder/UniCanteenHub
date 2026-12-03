@@ -11,13 +11,6 @@ export async function GET(req: Request) {
             where: { canteenId: olympiaCafeId },
         });
 
-        if (allFoods.length === 0) {
-            return NextResponse.json(
-                { error: "No foods found" },
-                { status: 404 }
-            );
-        }
-
         return NextResponse.json(allFoods);
     } catch (error) {
         return NextResponse.json(
